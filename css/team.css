@@ -1,5 +1,5 @@
 .team {
-  background: #f4f4fd;
+  background-color: #f4f4fd;
 }
 
 .team-title {
@@ -12,17 +12,19 @@
 
 .team-title-list {
   display: flex;
-  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 72px;
 }
 
 .team-list-item {
+  width: 264px;
+  border-radius: 0 0 4px 4px;
   box-shadow:
     0 2px 1px 0 rgba(46, 47, 66, 0.08),
     0 1px 1px 0 rgba(46, 47, 66, 0.16),
     0 1px 6px 0 rgba(46, 47, 66, 0.08);
-  background: #fff;
-  width: calc((100% - 3 * 24px) / 4);
-  border-radius: 0 0 4px 4px;
+  background-color: #ffffff;
 }
 
 .card-content {
@@ -45,15 +47,12 @@
 
 .socials {
   display: flex;
+  justify-content: center;
   gap: 24px;
 }
 
 .socials-item {
   width: calc((100% - 3 * 24px) / 4);
-}
-
-.socials-link {
-  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .socials .socials-link {
@@ -62,12 +61,26 @@
   align-items: center;
   width: 40px;
   height: 40px;
-  border-radius: 40px;
+  border-radius: 50%;
   background-color: #4d5ae5;
   color: #f4f4fd;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .socials .socials-link:hover,
 .socials .socials-link:focus {
   background-color: #404bbf;
+}
+
+@media screen and (min-width: 768px) {
+  .team-title-list {
+    row-gap: 64px;
+    column-gap: 24px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .team-title-list {
+    gap: 24px;
+  }
 }

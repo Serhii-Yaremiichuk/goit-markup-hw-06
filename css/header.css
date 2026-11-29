@@ -1,15 +1,12 @@
-.header {
-  border-bottom: 1px solid #e7e9fc;
-}
-.header > .container {
+.header .container {
   display: flex;
   align-items: center;
+  justify-content: space-between;
 }
 
 .header-logo {
   display: inline-block;
-  margin-right: 76px;
-  padding: 24px 0;
+  padding: 16px 0;
 }
 
 .header-logo,
@@ -26,61 +23,119 @@
   color: #4d5ae5;
 }
 
-.header-nav {
-  margin-right: auto;
+.header-nav,
+.address {
+  display: none;
 }
 
-.header-nav-list {
-  display: flex;
-  align-items: flex-start;
-  gap: 40px;
-}
-
-.header-nav-link {
-  font-weight: 500;
-  display: inline-block;
-  padding: 24px 0;
-  position: relative;
-  transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.header-nav-link:hover,
-.header-nav-link:focus {
-  color: #404bbf;
-}
-.header-nav-link:active {
-  background: #404bbf;
-}
-
-.current {
-  color: #404bbf;
-}
-.current::after {
-  content: "";
-  display: block;
-  bottom: 0;
-  left: 0;
-  border-radius: 2px;
-  width: 100%;
-  height: 4px;
-  background: #404bbf;
-  position: absolute;
-}
-
-.address-list {
+.menu-button {
   display: flex;
   align-items: center;
-  gap: 40px;
-}
-.address-link {
-  font-style: normal;
-  color: #434455;
-  display: inline-block;
-  padding: 24px 0;
-  transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  justify-content: center;
+  padding: 5px 4px;
+  width: 24px;
+  height: 24px;
+  border: none;
+  background-color: transparent;
 }
 
-.address-link:hover,
-.address-link:focus {
-  color: #404bbf;
+/* Планшет (від 768px) */
+@media screen and (min-width: 768px) {
+  .menu-button {
+    display: none;
+  }
+
+  .header-logo {
+    margin-right: 120px;
+    padding: 24px 0;
+  }
+
+  .header-nav {
+    display: block;
+    margin-right: auto;
+  }
+
+  .header-nav-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .header-nav-link {
+    font-weight: 500;
+    display: inline-block;
+    padding: 24px 0;
+    position: relative;
+    transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .header-nav-link:hover,
+  .header-nav-link:focus {
+    color: #404bbf;
+  }
+
+  .current {
+    color: #404bbf;
+  }
+
+  .current::after {
+    content: "";
+    display: block;
+    bottom: 0;
+    left: 0;
+    border-radius: 2px;
+    width: 100%;
+    height: 4px;
+    background-color: #404bbf;
+    position: absolute;
+  }
+
+  .address {
+    display: block;
+    font-style: normal;
+  }
+
+  .address-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .address-link {
+    font-style: normal;
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;
+    color: #434455;
+    display: block;
+    transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .address-link:hover,
+  .address-link:focus {
+    color: #404bbf;
+  }
+}
+
+/* Десктоп (від 1158px) */
+@media screen and (min-width: 1158px) {
+  .header {
+    border-bottom: 1px solid #e7e9fc;
+  }
+  .header-logo {
+    margin-right: 76px;
+  }
+
+  .address-list {
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .address-link {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    padding: 24px 0;
+  }
 }

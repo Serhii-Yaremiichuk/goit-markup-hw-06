@@ -23,9 +23,9 @@
 }
 .modal {
   border-radius: 4px;
-  padding: 72px 24px 24px 24px;
-  width: 408px;
-  min-height: 582px;
+  padding: 72px 16px 24px;
+  width: 288px;
+  min-height: 619px;
   /* overflow-y: auto; */
   box-shadow:
     0 1px 1px 0 rgba(0, 0, 0, 0.14),
@@ -207,4 +207,12 @@
 .modal-submit-btn:hover,
 .modal-submit-btn:focus {
   background-color: #404bbf;
+}
+
+@media screen and (min-width: 768px) {
+  .modal {
+    width: 408px;
+    min-height: 582px;
+    padding: 72px 24px 24px;
+  }
 }
